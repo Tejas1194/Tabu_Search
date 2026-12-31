@@ -21,13 +21,15 @@ The report explains the method and discusses how it differs from local search, s
 
 ```bash
 pip install numpy notebook
-jupyter notebook TSP.ipynb
+jupyter notebook tabu_search_tsp.ipynb
 ```
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `TSP.ipynb` | The implementation and example |
-| `CL603_Course-Project_Report.pdf` | Report |
-| `CL-603 - Optimization using Tabu Search.pdf` | Slides |
+| `tabu_search_tsp.ipynb` | The implementation and example |
+| `docs/report.pdf` | Report |
+| `docs/slides.pdf` | Slides |
+
+The assignment handout is on the `archive` branch.
